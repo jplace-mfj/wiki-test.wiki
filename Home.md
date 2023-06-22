@@ -42,4 +42,4 @@ This wiki is pretty great!
 * [ ] ~Hyperlinks within content~ (based on document title instead of its ID)
 * [x] See who wrote documentation
 * [x] View edit history for documentation to understand how a document has changed
-* [ ] Comment on documentation to ask questions or assign documentation task
+* [ ] ~Comment on documentation to ask questions or assign documentation task~ (I don't see a way to do this besides filing an Issue)
