@@ -32,14 +32,14 @@ This wiki is pretty great!
 * [x] Some form of export in case we want to move the wiki
 
 ## Good Writing Experience
-* [ ] ~Write in Markdown WYSIWYG~ (no WYSIWYG, no support for generating tables, ) 
+* [ ] ~Write in Markdown WYSIWYG~ (no WYSIWYG and limited markdown support. This is surprisingly annoying especially for things like building a table) 
 * [ ] ~Publish changes easily~ (you have to commit changes)
 * [x] Support rich content like lists, tables, images, diagrams, etc.
 * [x] Support code syntax highlighting
 
 ## Good Reading Experience
 * [x] Floating outline / Table of contents
-* [ ] ~Hyperlinks within content~ (based on document title instead of its ID)
+* [ ] ~Hyperlinks within content~ (based on document title so title changes require refactoring the docs)
 * [x] See who wrote documentation
 * [x] View edit history for documentation to understand how a document has changed
 * [ ] ~Comment on documentation to ask questions or assign documentation task~ (I don't see a way to do this besides filing an Issue)
