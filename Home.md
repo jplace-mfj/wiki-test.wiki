@@ -27,8 +27,8 @@ This wiki is pretty great!
 ## Content Storage
 * [x] Sign-in limited to MFJ employees
 * [x] Add unlimited pages of documentation
-* [ ] Organize documentation in a hierarchy?
-* [ ] Some form of searching content
+* [ ] ~Organize documentation in a hierarchy~ (there's no hierarchy)
+* [x] Some form of searching content
 * [x] Some form of export in case we want to move the wiki
 
 ## Good Writing Experience
@@ -38,8 +38,8 @@ This wiki is pretty great!
 * [x] Support code syntax highlighting
 
 ## Good Reading Experience
-* [ ] Floating outline / Table of contents
+* [x] Floating outline / Table of contents
 * [ ] Hyperlinks within content
-* [ ] See who wrote documentation
+* [x] See who wrote documentation
 * [x] View edit history for documentation to understand how a document has changed
 * [ ] Comment on documentation to ask questions or assign documentation task
