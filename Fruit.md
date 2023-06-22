@@ -1,0 +1,1 @@
+Bananas are my favorite fruit! Smoothies are good with them in it. Strawberries are good too.
